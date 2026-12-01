@@ -8,7 +8,7 @@
 			<dl>
     			<dt class="ingredient">Allergier</dt>
    				<dd>{{burger.allergies}}</dd>
-
+  
     		<dt class="ingredient">Ingredienser</dt>
     		<dd>{{burger.ingredients}}</dd>
 

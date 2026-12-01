@@ -49,7 +49,7 @@
     left:1em;
     position: absolute;
     z-index: 2;
-    color:black;
+    color:rgb(255, 0, 0);
     background: rgba(255,255,255, 0.5);
     padding: 1em;
   }

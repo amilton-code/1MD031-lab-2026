@@ -1,0 +1,26 @@
+[
+  {
+    "name": "The Crabby Patty",
+    "image": "https://i.ytimg.com/vi/k5e1HPeusiA/hqdefault.jpg",
+    "ingredients": "Hemligt",
+    "allergies": "Laktos, Gluten, Ägg",
+    "lactose": true,
+    "gluten": true
+  },
+  {
+    "name": "Mr Burgare",
+    "image": "https://t4.ftcdn.net/jpg/10/92/90/11/360_F_1092901172_JSw3e1yHiqf8QwKZoVeEnMQn3uA0HPLI.jpg",
+    "ingredients": "Kärlek",
+    "allergies": "Inga",
+    "lactose": false,
+    "gluten": false
+  },
+  {
+    "name": "Dr Burgare",
+    "image": "https://img.magnific.com/premium-vector/monster-burger-with-teeth-tongue-cartoon-illustration_2296-434.jpg?semt=ais_hybrid&w=740&q=80",
+    "ingredients": "RAÆAAH",
+    "allergies": "Inga",
+    "lactose": false,
+    "gluten": false
+  }
+]
